@@ -1,0 +1,149 @@
+* {
+    font-family: "Poppins", sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin: 17px 0px 194px 42px;
+}
+
+.link-header {
+    color: #17233D;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.875px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 36px;
+}
+
+.button-header {
+    width: 124px;
+    height: 51px;
+    border-radius: 6px;
+    border: 1px solid #4CB538;
+    background: #6FBF44;
+    cursor: pointer;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 1px;
+}
+
+.logo-image {
+    width: 595px;
+    height: 500px;
+    margin-left: 121px;
+    display: inline-block;
+    top: 20px;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+section {
+    display: inline-block;
+    margin-left: 57px;
+}
+
+h1 {
+    width: 582px;
+    color: #161A49;
+    font-size: 62px;
+    font-weight: 700;
+    line-height: 82px;
+    letter-spacing: 0.596px;
+
+}
+
+p {
+    width: 493px;
+    color: #4B505A;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    margin-top: 47px;
+    margin-bottom: 55px;
+}
+
+.link-section {
+    color: #6FBF44;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    margin-bottom: 40px;
+}
+
+@media screen and (max-width: 570px) {
+    .link-header {
+        display: none;
+    }
+
+    header {
+        display: flex;
+        justify-content: flex-end;
+        padding: 20px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .button-header {
+        width: 91px;
+        height: 31px;
+        font-size: 12px;
+    }
+
+    main {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 30px 20px;
+        position: relative;
+    }
+
+    .logo-image {
+        width: 312px;
+        height: 288px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    h1 {
+        width: 278px;
+        text-align: center;
+        font-size: 30px;
+        line-height: 30px;
+        letter-spacing: 0.596px;
+        display: block;
+        margin: 0 auto;
+        margin-bottom: 15px;
+    }
+
+    p {
+        width: 304px;
+        height: auto;
+        text-align: center;
+        font-size: 18px;
+        line-height: 33px;
+        letter-spacing: 0.5px;
+        margin-bottom: 15px;
+        margin-top: 15px;
+    }
+
+    .link-section {
+        margin-top: 10px;
+    }
+}
